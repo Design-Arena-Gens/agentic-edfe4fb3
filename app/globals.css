@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0f1a;
+  --surface: #0f1524;
+  --text: #e6f3f5;
+  --muted: #99a3ad;
+  --neon: #00e5ff;
+  --accent: #00b3c7;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  background-image:
+    radial-gradient(1000px 400px at 80% -10%, rgba(0,229,255,0.12), transparent 60%),
+    radial-gradient(800px 300px at 10% -10%, rgba(0,179,199,0.10), transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+}
+
+.neon-ring {
+  box-shadow: 0 0 0 2px rgba(0,229,255,0.25), inset 0 0 40px rgba(0,229,255,0.08);
+}
+
+.glow {
+  text-shadow: 0 0 12px rgba(0,229,255,0.65);
+}
+
+.section {
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  backdrop-filter: blur(6px);
+}
+
+.card {
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015));
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 font-medium;
+  color: #001b1f;
+  background: linear-gradient(90deg, var(--neon), #64f1ff);
+  box-shadow: 0 10px 30px rgba(0,229,255,0.25);
+}
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 font-medium border;
+  border-color: rgba(255,255,255,0.18);
+  color: var(--text);
+  background: rgba(255,255,255,0.02);
+}
+.btn-outline:hover {
+  border-color: rgba(0,229,255,0.6);
+  box-shadow: 0 0 0 3px rgba(0,229,255,0.15);
+}
+
+a {
+  @apply transition-colors;
+}
